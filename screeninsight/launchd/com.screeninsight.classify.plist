@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.screeninsight.classify</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/kashish/Desktop/Claude Code/.venv/bin/screeninsight</string>
+        <string>classify</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/kashish/Desktop/Claude Code</string>
+    <key>StartInterval</key>
+    <integer>3600</integer>
+    <key>StandardOutPath</key>
+    <string>/Users/kashish/ScreenInsight/logs/classify.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/kashish/ScreenInsight/logs/classify.err.log</string>
+</dict>
+</plist>
